@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>kusis_Fahrzeugauswahl</title>
+
+<!-- CarQuery API -->
+<script src="https://www.carqueryapi.com/js/carquery.0.3.4.js"></script>
+
+<!-- Dark Mode Styling -->
+<style>
+    body {
+        background-color: #0d0d0d;
+        color: #e6e6e6;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+    }
+
+    h2 {
+        color: #4da6ff;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .container {
+        max-width: 500px;
+        margin: 0 auto;
+        background: #1a1a1a;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.6);
+    }
+
+    label {
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>kusis_Fahrzeugauswahl</title>
+
+<!-- CarQuery API -->
+<script src="https://www.carqueryapi.com/js/carquery.0.3.4.js"></script>
+
+<!-- Dark Mode Styling -->
+<style>
+    body {
+        background-color: #0d0d0d;
+        color: #e6e6e6;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+    }
+
+    h2 {
+        color: #4da6ff;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .container {
+        max-width: 500px;
+        margin: 0 auto;
+        background: #1a1a1a;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.6);
+    }
+
+    label {
+        display: block;
+        margin-top: 15px;
+        font-size: 14px;
+        color: #bfbfbf;
+    }
+
+    select {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        background: #262626;
+        color: #e6e6e6;
+        border: 1px solid #333;
+        border-radius: 5px;
+        font-size: 15px;
+    }
+
+    select:focus {
+        outline: none;
+        border-color: #4da6ff;
+        box-shadow: 0 0 5px #4da6ff;
+    }
+</style>
+</head>
+
+<body>
+
+<h2>Fahrzeug auswählen</h2>
+
+<div class="container">
+    <label>Marke:</label>
+    <select id="marke"></select>
+
+    <label>Modell:</label>
+    <select id="modell"></select>
+
+    <label>Baujahr:</label>
+    <select id="jahr"></select>
+
+    <label>Motor / Trim:</label>
+    <select id="motor"></select>
+</div>
+
+<script>
+    // CarQuery initialisieren
+    var carquery = new CarQuery();
+    carquery.init();
+
+    // Filter optional deaktivieren (zeigt ALLE Fahrzeuge)
+    carquery.setFilters({});
+
+    // Dropdowns verbinden
+    carquery.initYearMakeModelTrim('jahr', 'marke', 'modell', 'motor');
+
+    // Standardtexte setzen
+    carquery.setDefaultOptionText();
+</script>
+
+</body>
+</html>
